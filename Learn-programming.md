@@ -78,3 +78,27 @@ console.log(double(2))
 
 
 ```
+
+Hoe je de parameter moet gebruiken. de parameter kun je alleen binnen de functie gebruiken 
+```js
+
+// number wordt tussen in de parenthesis gedefineerd
+function double(number) {
+    // number kan alleen binnen de functie gebruikt worden
+    return number * 2
+}
+// number parameter moet je niet buiten de functie gebruiken
+
+```
+
+functies kunnen meerdere parameters hebben ze moeten met een een spatie en komma geschreven worden maakt het beter leesbaar en ook makkelijker om te hergebruiken 
+
+```js
+
+function triple(number, text) {
+
+return number * 3
+
+}
+
+```
