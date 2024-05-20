@@ -102,3 +102,18 @@ return number * 3
 }
 
 ```
+
+The number variable dat meegegeven is aan de functie triple is een parameter. De 5 en 10 dat is meegegeven aan de tripple zijn argumenten.
+
+```js
+
+function triple(number) {
+
+return number * 3
+
+}
+
+triple(5)
+tirple(10)
+
+```
