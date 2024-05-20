@@ -237,3 +237,34 @@ console.log(sum(3, 5)) // Zal in de console 8 weergeven
 console.log(sum(4, 1)) // Zal in de console 5 weergeven
 
 ```
+
+## Strings 2
+
+.toUpperCase() geeft de mogelijkheid om een copy te maken van een string en het te converteren van elke karakter naar hoofdletters. bijvoorbeeld van "alex" naar "Alex"
+
+Voorbeeld code:
+
+```
+
+let name = "alex"
+let shouting = name.toUpperCase()
+console.log(shouting) // resultaat is Alex
+console.log(name) // resultaar blijft het zelfde alex
+
+```
+
+Wat ook belangerijk is ondescheid kunnen maken tussen methodes en properties,
+
+name.lenght is een property en name.toUpperCase() is een methode. Methodes hebben parenthesses `()` nodig aan het einde om te werken.
+
+Een methode is een functie met het verschil dat de methode geroepen word op iets. Als voorbeeld `.toUpperCase()` is een methode dat opgeroepen wordt op een string.
+
+```js
+
+let name = "SaM"
+let lowercased = name.toLowerCase()
+console.log(lowercased) // "sam"
+console.log(name) // "SaM" blijft het zelfde
+ 
+```
+
