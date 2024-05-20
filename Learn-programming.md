@@ -673,3 +673,14 @@ export function divide(a, b) {
 * werken met nummers
 * werken met strings
 
+## Comparisons 
+
+groter dan 
+
+```js
+
+10 > 5 // true(omdat 10 groter is dan 5)
+5 > 8 // false(want 5 is kleiner dan 8)
+10 > 10 //false want 10 is gelijk aan 10)
+
+```
