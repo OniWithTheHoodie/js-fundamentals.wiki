@@ -665,5 +665,11 @@ export function divide(a, b) {
 
 ```
 
+## Project recap
 
+* Defineren van variables
+* gebruik van operatorer
+* functies verder uitwerken
+* werken met nummers
+* werken met strings
 
