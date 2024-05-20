@@ -693,3 +693,14 @@ let result = a > b
 console.log(result) // true want a(20) is groter dan b(10) 
 
 ```
+
+## Booleans
+
+Booleans zijn of waar of onwaar 
+
+voorbeeld canVote krijgt een waarde van true `let canVote = true`
+
+dit creëert een variable waar de waarde een boolean is dat waar/true is.
+
+andere voorbeeld 'let canVote = false'  nu is de waarde van de boolean onwaar/false.
+
