@@ -1078,3 +1078,29 @@ de `=` operator is voor asignments/opdrachten
 de `===` teken is bedoeld voor vergelijkingen
 vergissingen tussen `=` en `===`is een veel voorkomende fout
 `!==` is het tegenovergestelde van `===` en geeft true als 2 nummers niet het zelfde zijn 
+
+## if conditions
+
+if conditions geeft ons de mogelijkheid om een stuk code mee te geven met wat voorwaardes.
+
+**Voorbeeld:**
+
+Als ik om 9 uur 's ochtends wakker word, dan ga ik joggen.
+
+Dus de voorwaarde is dat als je voor 9uur wakker wordt je gaat joggen.
+als deze voorwaarde in effect gaat is het `true`, dan ga je joggen.
+Maar als je later dan 9uur wakker wordt dan is de voorwaarde `false`.
+
+code voorbeeld met if statements:
+
+```js
+
+let grade = 15
+if(grade >=  10) {
+
+console.log("Je bent geslaagd")
+}
+
+```
+
+* het trefwoord `if` is een conditie 
