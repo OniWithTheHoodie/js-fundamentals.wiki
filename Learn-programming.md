@@ -704,3 +704,8 @@ dit creëert een variable waar de waarde een boolean is dat waar/true is.
 
 andere voorbeeld 'let canVote = false'  nu is de waarde van de boolean onwaar/false.
 
+Het is belangerijk dat Booleans zonder double quotes geschreven wordt anders werkt het true/false conditie niet en wordt het gezien als een string 
+
+* Booleans kunnen ja/nee antwoorden zijn naar vragen
+* Er zijn alleen 2 Boolean waardes true of false.
+* Booleans moeten niet in double quotes '""' dat doe je alleen voor strings anders werkt de boolean niet
