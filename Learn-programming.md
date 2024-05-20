@@ -684,3 +684,12 @@ groter dan
 10 > 10 //false want 10 is gelijk aan 10)
 
 ```
+
+```js
+
+let a = 20
+let b = 10
+let result = a > b
+console.log(result) // true want a(20) is groter dan b(10) 
+
+```
