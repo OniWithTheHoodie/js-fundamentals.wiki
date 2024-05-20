@@ -268,3 +268,5 @@ console.log(name) // "SaM" blijft het zelfde
  
 ```
 
+![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/3b8a0fb7-aea9-4389-b7ab-9248e371362b)
+
