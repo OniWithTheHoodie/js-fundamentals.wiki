@@ -643,3 +643,27 @@ equal.addEventListener("click", () => {
 
 ![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/3b8a0fb7-aea9-4389-b7ab-9248e371362b)
 
+Code die ik verder moest uitwerken door het implimenteren van de +, -, x en / functie
+
+```js
+
+export function sum(a, b) {
+    return a + b
+}
+
+export function subtract(a, b) {
+    return a - b 
+}
+
+export function multiply(a, b) {
+    return a * b
+}
+
+export function divide(a, b) {
+    return a / b
+}
+
+```
+
+
+
