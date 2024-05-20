@@ -1,3 +1,5 @@
+## Basic Operators
+
 Voor Learnprogramming.online ben ik eerst begonnen aan de fundementals. 
 
 Ik heb hier wat uitleg gekregen over hoe je variablen kunt gebruiken de eerste variable ging specifiek over let en dat je de let variable en de naam die je het geeft aan kunt spreken op de directe naam van de variable en hergebruiken. 
@@ -39,6 +41,8 @@ vanuit het werken met variables krijg je uitleg over hoe functies werkt een func
 `return` kan alleen in een functie gebruikt worden 
 
 ```js
+
+## Basic Function
 
 // eerst geef je aan dat de stuk code die geschreven wordt een function is. De function geef je een naam in dit geval is de naam double en geef je een parameter mee de parameter zet je in parenthesess `()` een parameter is een placeholder dat kan zijn een string, number of een list. Ik heb hier number als parameter gegeven.
 
@@ -91,6 +95,8 @@ function double(number) {
 
 ```
 
+## Basic Function 2
+
 functies kunnen meerdere parameters hebben ze moeten met een een spatie en komma geschreven worden maakt het beter leesbaar en ook makkelijker om te hergebruiken 
 
 ```js
@@ -117,3 +123,25 @@ triple(5)
 tirple(10)
 
 ```
+
+## .length
+
+.length is een property(eigendom) van string dat de nummer van een karakter in een string terug stuurt.
+
+Het is de enigste property op een string. Het woord property in dit geval is soort van een eigenschap van een string dat al berekend(computed) is.
+
+Er wordt aangegeven in Learn programming dat er meestal veel gemaakte fouten zijn met het declareren van of gebruikt van `.length`. Veel gemaakte fouten is dat het op deze manier gebruikt wordt. `"city".length` en dat is niet hoe je het hoort te gebruiken. Dit zal altijd het resultaat 4 terug sturen omdat je de lengte van het woord city krijgt en niet het variable city.
+
+Dus City is een variable dat een string vertegenwoordigd. Als je een variable oproept moet het niet gewrapt worden in dubbel quotes.
+
+**voorbeeld**
+
+```js
+
+let city = "Stockholm"
+city.length //Dit stuurt terug het resultaat 9, Stockholm heeft in dit geval 9 karakters.
+
+```
+## String
+
+Een string is een tekst, een set van karakters dat je kunt schrijven dat verschillende dingen kan vertegenwoordigen zoals naam, stad, land, omschrijving, product, titel etc. Strings beginnen met een double quote '"' en eindigt met een double quote `"`. Het vergeten van de double quotes bij het schrijven van een string zijn vaak voorkomende fouten die gemaakt worden.  
