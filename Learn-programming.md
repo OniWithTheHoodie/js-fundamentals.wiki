@@ -173,4 +173,67 @@ Dit defineerd dat `city` een variable is en Amsterdam een string Amsterdam begin
 
 ## Console.log
 
+Bij het schrijven van variables en functions, wordt het moeilijker om te onthouden wat sommige waardes zijn van een variable, Dus is het handig om console.log te gebruiken om het te kunnen realiseren.
 
+Dit is een handige functie voor developers, niet het eind gebruiker.
+
+```js
+
+let name = "Sam"
+console.log(name) // zal de waarde Same in de log tonen
+
+let age = 20
+console.log(age) // zal de waarde 20 in de log tonen
+
+```
+
+Het voordeel hiervan is dat je waarde van deze variablen kunt realiseren omdat het uiteindelijk ingewikkelder gaat worden bij het schrijven van een block code wat `console.log()` erg waardevol maakt.
+
+`console.log()` helpt je ook om bugs te vinden
+
+Voorbeeld code stel dat je niet weet wat de waarde van number * 2 gaat zijn. En je wilt `console.log()` gebruiken. Moet je het zo gebruiken
+
+```js
+
+function double(number) {
+
+console.log(number * 2)
+return number * 2
+// In dit geval wird de return in de functie als laatst gerunt en return stopt het functie.
+
+}
+
+```
+
+```js
+
+function double(number) {
+
+
+console.log(number * 2)
+return number * 2
+
+}
+let result = double(4)
+
+//resultaat is 8 en ook in de console log zien wij 8
+
+``
+
+`console.log()` vervangt niet return het verander ook niet het resultaat van de functie het laat je alleen de waarde in een string of nummer zien in de console.
+
+
+Een andere voorbeeld hoe je het kun gebruiken als je bijvoorbeeld meerdere parameters hebt.
+
+```js
+
+function sum(a, b) {
+
+return a + b
+
+}
+
+console.log(sum(3, 5)) // Zal in de console 8 weergeven
+console.log(sum(4, 1)) // Zal in de console 5 weergeven
+
+```
