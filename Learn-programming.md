@@ -673,26 +673,6 @@ export function divide(a, b) {
 * werken met nummers
 * werken met strings
 
-## Comparisons 
-
-groter dan 
-
-```js
-
-10 > 5 // true(omdat 10 groter is dan 5)
-5 > 8 // false(want 5 is kleiner dan 8)
-10 > 10 //false want 10 is gelijk aan 10)
-
-```
-
-```js
-
-let a = 20
-let b = 10
-let result = a > b
-console.log(result) // true want a(20) is groter dan b(10) 
-
-```
 ## Project 2 Name variation app
 
 ![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/26be63f6-05c6-4570-a295-fd0bd11e944f)
@@ -1025,3 +1005,76 @@ Het is belangerijk dat Booleans zonder double quotes geschreven wordt anders wer
 * Er zijn alleen 2 Boolean waardes true of false.
 * Booleans moeten niet in double quotes '""' dat doe je alleen voor strings anders werkt de boolean niet
 
+## Comparisons(Vergelijkingen)
+
+groter dan 
+
+```js
+
+10 > 5 // true(omdat 10 groter is dan 5)
+5 > 8 // false(want 5 is kleiner dan 8)
+10 > 10 //false want 10 is gelijk aan 10)
+
+```
+
+```js
+
+let a = 20
+let b = 10
+let result = a > b
+console.log(result) // true want a(20) is groter dan b(10) 
+
+```
+
+## Equality comparison
+
+In het code voorbeeld willen wij een vergelijking doen alleen is '=' geen vergelijking maar een opdracht/assignment.
+
+```js
+
+let age = 10
+age = 20  // is geen vergelijking. `=` dit is een opdracht die je mee geeft
+console.log(age) //20 (is de nieuwe waarde van het variable age)
+
+```
+
+Om een vergelijking te kunnen doen moet er een andere operator gebruikt worden voor vergelijkingen de operator 3 is tekens `===`.
+
+Voorbeeld code met nummers:
+
+```js
+
+15 === 20 // false want 15 is niet gelijk aan 20
+20 === 20 // true want 20 is gelijk aan 20
+5 === 5 // true want 5 is gelijk aan 5
+
+```
+
+voorbeeld code met variable:
+
+```js
+
+let number = 20
+
+number === 20 // true want de number is 20, wat gelijk is aan 20
+number == 10 // false want de number is 20, en is niet gelijk aan 10
+
+```
+
+Er wordt ook verteld waarom geen 2 is tekens gebruiken voor vergelijkingen omdat het veel nadelen heeft.
+Er zijn 2 equality comparison met 2 is tekens `==` Maar het is niet aanbevolen en het beter is om ``===`.
+
+het tegenovergestelde van `===` is !== hiermee kun je checken of 2 nummers niet het zelfde zijn.
+
+```js
+
+15 !== 10 //true want 15 en 10 zijn 2 verschillende nummers
+5 !== 5 //false want 5 en 5 zijn de zelfde nummers
+
+```
+
+**recap**
+de `=` operator is voor asignments/opdrachten
+de `===` teken is bedoeld voor vergelijkingen
+vergissingen tussen `=` en `===`is een veel voorkomende fout
+`!==` is het tegenovergestelde van `===` en geeft true als 2 nummers niet het zelfde zijn 
