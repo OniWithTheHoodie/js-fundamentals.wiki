@@ -124,7 +124,7 @@ tirple(10)
 
 ```
 
-## .length
+## Variable(.length)
 
 .length is een property(eigendom) van string dat de nummer van een karakter in een string terug stuurt.
 
@@ -145,3 +145,32 @@ city.length //Dit stuurt terug het resultaat 9, Stockholm heeft in dit geval 9 k
 ## String
 
 Een string is een tekst, een set van karakters dat je kunt schrijven dat verschillende dingen kan vertegenwoordigen zoals naam, stad, land, omschrijving, product, titel etc. Strings beginnen met een double quote '"' en eindigt met een double quote `"`. Het vergeten van de double quotes bij het schrijven van een string zijn vaak voorkomende fouten die gemaakt worden.  
+
+Programeer talen hebben wat we noemen data types, er zijn verschillende soort tyoes dan een variable kan opslaan. In het echte leven, een nummer bijvoorbeeld (35) is een andere dan een naam als voorbeeld (Sam). De een is nummer en de ander een string.
+
+Voorbeeld code waar er 2 variables worden gemaakt
+
+```js
+
+let year = 2020 // year is 2020
+let nextDecade = year + 10 // nextDecade heeft de waarde van 2030 omdat year wordt meegegeven dat is 2020 + 10
+
+```
+
+Als je de eerste keer een variable definieert, moet je het defineren met een let, hoe dan ook, De volgende keer je dezelfde variable hergebruikt. moet je het niet nog een keer met een let defineren hier is een voorbeeld.
+
+```js
+
+let year = 2020
+year = 2030
+
+```
+Hoe weet Javascript dat year een variable is en niet een string ? Omdat het alleen een string zal zijn als het in een double quote zit `"`
+
+Als je `let city = Amsterdam`, codeerd zal de programeer taal denken dat Amsterdam een variable is en dit is niet het geval. Er is geen bestaande variable genaamd Amsterdam. Inplaats daarvan willen we de tekst amsterdam opgeslagen hebben in let city. Dus moet het gewrapped worden in double quotes.
+
+Dit defineerd dat `city` een variable is en Amsterdam een string Amsterdam begint en eindigt met een double quote `"` `let city = "Amsterdam"`.
+
+## Console.log
+
+
