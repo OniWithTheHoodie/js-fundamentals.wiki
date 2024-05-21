@@ -1103,4 +1103,12 @@ console.log("Je bent geslaagd")
 
 ```
 
-* het trefwoord `if` is een conditie 
+* Het trefwoord `if`, wordt gevolgd met een voorwaarde tussen in the parentheses `()`.
+* het voorwaarde, is grade >= 10
+* Curlybraces `{}` bevatten het stuk code dat voorwaardelijk moet worden uitgevoerd (dit wordt het lichaam van de if genoemd).
+
+grade `>= 10` is net als een vraag. Het is een vraag die je stel aan de computer. in dit geval vraag ik: Is het grade/cijfer groter of gelijk aan 10?. en het antwoord is true or false wat ook een Boolean is.
+
+Als het antwoord true is, runt het de stuk code dat gelijk is aan true. Zo niet wordt het genegeerd.
+
+Als het antwoordt true is, wordt console.log("Je bent geslaagd ") gerunt in de log. 
