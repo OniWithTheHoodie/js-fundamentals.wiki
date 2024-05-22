@@ -1112,3 +1112,45 @@ grade `>= 10` is net als een vraag. Het is een vraag die je stel aan de computer
 Als het antwoord true is, runt het de stuk code dat gelijk is aan true. Zo niet wordt het genegeerd.
 
 Als het antwoordt true is, wordt console.log("Je bent geslaagd ") gerunt in de log. 
+
+Als het antwoord false is: 
+
+```js
+
+let grade = 15
+if(grade >=  10) {
+
+console.log("Je bent geslaagd")
+}
+
+```
+
+Als het antwoord false is word de code tussen de curly braces niet gerund.
+
+**Recap**
+
+* The `if` keywoord geeft de mogelijkheid om code met condities te runnen gebaseerd op bepaalde voorwaardes
+* De voorwaardes binnen de if zijn `true` of `false`
+* Als het antwoord `true` is wordt de code tussen de braces gerunt
+* als hef `false` is wordt de code tussen de braces genegeerd.
+
+Normaal runt de code van boven naar beneden voorbeeld: 
+
+```js
+
+let year = 2020
+let nextDecade = year + 10
+console.log(NextDecade)
+
+```
+
+De code begin eerst met het eerste regel variable `year`. Dan, runt het de 2de lijn met het variable `nextDecade`. En dan als laatst, runt het `console.log(nextDecade)`.
+
+met `if` condities wordt de code ook van boven naar beneden gerunt, alleen met de voorwaardes wordt er gekeken of de voorwaardes `true` zijn, dan wordt wat in de curly braces zit gerunt. Als het `false` is wordt het genergeerd 
+
+`let age = 15` wordt gerunt
+
+Dan, de voorwaarde `age >= 18` wordt geëvalueerd. het resultaat wordt `false`. Dus, alle code tussen in de curly braces dat is `{console.log("Je kunt stemmen")}`. 
+
+console.log("Einde van het programa") wordt als het waare gerunt.
+
