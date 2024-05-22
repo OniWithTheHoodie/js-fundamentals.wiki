@@ -1154,3 +1154,52 @@ Dan, de voorwaarde `age >= 18` wordt geëvalueerd. het resultaat wordt `false`. 
 
 console.log("Einde van het programa") wordt als het waare gerunt.
 
+## Write you own conditions
+
+Het is hier de bedoeling dat ik leer hoe ik zelf `if statments kan schrijven`
+
+voorbeeld code met uitleg
+
+```js
+
+function canVote(age) {
+
+if(age >= 18) {
+return true
+}
+
+}
+
+
+```
+
+* Ik begin eerst met het trefwoord `if`
+* vervolgens maak ik een open parentheses `(`
+* Dan geef ik het voorwaardes als `age` grote is of gelijks is `>=` `18` dit gaat tussen in de parentheses
+* vervolgens sluit ik het met een closes/geslote parentheses `)`
+* Dan voor het resultaat maak ik de body waar de resultaat in komt te staan. dan open ik het met een curly brace `{`
+* dan zeg ik `return true` 
+* En sluit ik het met een closed/geslote curly brace `}`
+
+Bij het schrijven van if statements zijn er best voorkomende errors voorbeeld hiervan is 
+
+```js
+
+//Foute code
+if (age >= 18) {
+
+```
+
+moet afgeslote worden met  een closing/gesloten curly brace `}`. anders krijg je als error message: Unexpected end of input.
+
+andere voorbeeld:
+
+```js
+
+if age >= 18 {
+
+}
+
+```
+
+Dan krijg je Undexpected identifier om dat het `age >= 18` niet in parentheses zitten `(age >= 18)`
