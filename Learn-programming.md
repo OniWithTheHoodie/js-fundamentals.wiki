@@ -1203,4 +1203,38 @@ if age >= 18 {
 
 ```
 
-Dan krijg je Undexpected identifier om dat het `age >= 18` niet in parentheses zitten `(age >= 18)`
+Dan krijg je Unexpected identifier om dat het `age >= 18` niet in parentheses zitten `(age >= 18)`
+
+## Multiple if conditions 
+
+Je kunt ook meerdere if statement schrijven in 1 functie schrijven als voorbeeld:
+
+```js
+
+function getVotingMessage(age) {
+    if (age >= 18) {
+    return "U kunt stemmen"
+    } 
+
+    if (age < 18) {
+    return "U kunt niet stemmen"
+    }
+}
+
+```
+
+Hoe het gebruikt kan worden
+
+```js
+
+getVotingMessage(20) //stuurt "U kunt stemmen terug"
+getVotingMessage(10) //stuurt "U kunt niet stemmen"
+
+Hier zijn 2 branches gemaakt met if statement 1 waar als `age >= 18`en ander als het de tegenovergestelde is `age < 18`.
+
+Je kunt meerdere if condities hebben in een functie
+
+```
+Visualisatie van hoe de if statement wordt uitgevoerd 
+
+![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/82f6e52e-48dc-4b95-9a2c-be484e0ff30e)
