@@ -717,7 +717,7 @@ export function divide(a, b) {
 
 ```
 
-````css
+```css
 
 :root {
   --white: #fff;
@@ -984,6 +984,7 @@ export function getUpper(name) {
 }
 
 ```
+
 **eind resultaat**
 
 ![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/c840b721-4c34-4881-8a9d-3ca3f147b0e0)
@@ -1154,7 +1155,7 @@ Dan, de voorwaarde `age >= 18` wordt geëvalueerd. het resultaat wordt `false`. 
 
 console.log("Einde van het programa") wordt als het waare gerunt.
 
-## Write you own conditions
+## Write your own conditions
 
 Het is hier de bedoeling dat ik leer hoe ik zelf `if statments kan schrijven`
 
