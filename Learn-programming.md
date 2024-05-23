@@ -1586,3 +1586,5 @@ export function getMessage(value) {
 }
 
 ```
+
+![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/73da139e-e506-49e4-affc-0dd1b6fc086d)
