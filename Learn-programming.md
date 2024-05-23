@@ -1238,3 +1238,351 @@ Je kunt meerdere if condities hebben in een functie
 Visualisatie van hoe de if statement wordt uitgevoerd 
 
 ![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/82f6e52e-48dc-4b95-9a2c-be484e0ff30e)
+
+## project 3 If statements(Shopping list Message)
+
+in dit project was er al html, css en js voorgeschreven. Alleen was het nu de bedoeling dat je if statements moest schrijven in function, maar dan in een branch. je moest if statetments schrijven aan de hand van het voorbeeld, dat er een bericht wordt getoond als de voorwaarden zijn voldaan.
+
+![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/f35527e7-50d6-4de7-a79f-fce55b4ebf45)
+
+![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/bdd6c1e1-aa47-461e-bbb8-54e39aac6d6c)
+
+
+Voorgeschreven code:
+
+**index.html**
+
+```html
+
+<nav class="navbar">
+    <h1 class="nav-brand">Shopping basket</h1>
+</nav>
+
+<main class="container">
+    <button id="sub-item" class="btn btn-accent"> - </button>
+    <input type="number" id="items-count" value="0" readonly class="textbox" />
+    <button id="add-item" class="btn btn-accent"> + </button>
+
+    <p id="message"></p>
+</main>
+
+```
+
+**index.css**
+
+```css
+
+:root {
+  --white: #fff;
+  --black: #000;
+
+  /* Primary colors*/
+  --primary-1: #D07A1C;
+  --primary-2: #E79E4F;
+  --primary-3: #E1B98E;
+  --primary-4: #F8D9B7;
+  --primary-5: #FCF0E3;
+
+  /* Neutral colors */
+  --neutral-1: #2c2c2c;
+  --neutral-2: #434343;
+  --neutral-3: #94868b;
+  --neutral-4: #d9cfd3;
+  --neutral-5: #f2ecee;
+
+  /* Accent-blue colors */
+  --accent-1: #970e3d;
+  --accent-2: #c43464;
+  --accent-3: #de7699;
+  --accent-4: #e6c3ce;
+  --accent-5: #fff2f7;
+}
+
+body {
+  background-color: var(--neutral-5);
+  margin: 0;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: normal;
+}
+
+p {
+  line-height: 30px;
+  font-size: 18px;
+}
+
+a {
+  color: var(--primary-2);
+  font-weight: bold;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.rounded {
+  border-radius: 30px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 3px;
+  display: inline-block;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 13px 40px;
+  border: 0;
+  transition: background-color 200ms, color 200ms;
+}
+
+.btn-default {
+  color: var(--white);
+  background-color: var(--primary-1);
+}
+
+.btn-default:hover,
+.btn-outline:hover {
+  color: var(--white);
+  background-color: var(--primary-2);
+  text-decoration: none;
+}
+
+.btn-default:active,
+.btn-outline:active {
+  color: var(--primary-1);
+  background-color: var(--primary-4);
+}
+
+.btn-default[disabled],
+.btn-outline[disabled] {
+  color: var(--primary-4);
+  background-color: var(--primary-5);
+  cursor: default;
+}
+
+.btn-accent {
+  color: var(--white);
+  background-color: var(--accent-1);
+}
+
+.btn-accent:hover {
+  color: var(--white);
+  background-color: var(--accent-2);
+  text-decoration: none;
+}
+
+.btn-accent:active {
+  color: var(--accent-1);
+  background-color: var(--accent-4);
+}
+
+.btn-accent[disabled] {
+  color: var(--accent-4);
+  background-color: var(--accent-5);
+  cursor: default;
+}
+
+.btn-outline {
+  color: var(--primary-1);
+  background-color: var(--primary-4);
+  border: var(--primary-1) 2px solid;
+  box-shadow: 1px 1px 7px #c4c4c4;
+  padding: 8px 25px;
+  border-radius: 10px;
+}
+
+/* FORMS */
+.form h2 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.form h3 {
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+.form-section {
+  border-bottom: var(--neutral-4) solid 1px;
+  margin-bottom: 20px;
+}
+
+.input-required {
+  color: var(--primary-2);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0 1px;
+}
+
+.label {
+  display: block;
+  font-weight: 500;
+}
+
+.input {
+  font-size: 16px;
+  margin-top: 1em;
+  margin-bottom: 1.5em;
+  padding: 0.75em 0.5em;
+  min-width: 200px;
+  border: none;
+  border-left: 7px solid var(--neutral-4);
+  transition: border-left-color 160ms;
+  background-color: white;
+}
+
+::placeholder {
+  color: var(--neutral-3);
+}
+
+.input:focus {
+  outline: none;
+  border-left: 7px solid var(--primary-1);
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: white;
+  padding: 10px;
+  box-shadow: 0px 3px 7px 1px rgba(0, 0, 0, 0.07),
+    0px -3px 7px 1px rgba(0, 0, 0, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nav-brand {
+  font-weight: 450;
+  text-decoration: none;
+  padding-left: 20px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: initial;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead {
+  background-color: var(--primary-1);
+  color: white;
+  border: 1px solid white;
+}
+
+.table th {
+  padding: 15px;
+}
+.table td {
+  padding: 10px;
+}
+
+.table tbody {
+  font-size: 18px;
+  border: 1px solid white;
+}
+.table tbody tr:nth-child(2n) {
+  background-color: white;
+}
+
+.table tbody tr:nth-child(2n + 1) {
+  background-color: var(--neutral-5);
+}
+
+.textbox {
+  border: 0;
+  min-width: 80px;
+  padding: 15px 15px;
+  font-size: 16px;
+  min-height: 50px;
+  border-radius: 3px;
+  transition: opacity 200ms ease-out;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+  margin: 0 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 20px;
+}
+
+```
+
+**index.js**
+
+```js
+
+import {getMessage} from "./message.js";
+
+let itemsCount = document.querySelector("#items-count");
+
+function renderMessage() {
+    let value = Number.parseInt(itemsCount.value, 10)
+    let message = getMessage(value)
+    document.querySelector("#message").textContent = message
+}
+
+document.querySelector("#add-item").addEventListener("click", function() {
+    itemsCount.value = Number.parseInt(itemsCount.value, 10) + 1;
+    renderMessage();
+});
+
+document.querySelector("#sub-item").addEventListener("click", function () {
+    itemsCount.value = Number.parseInt(itemsCount.value, 10) - 1;
+    renderMessage();
+});
+
+// the first time the page loads
+renderMessage();
+
+
+```
+
+code die ik uit moest werken voor de berichten
+
+**message.js**
+
+```js
+
+export function getMessage(value) {
+    console.log(value)
+    if (value <= -1) {
+        return "Invalid number"
+    }
+
+    if (value === 0) {
+        return "You don't have any items in your shopping list"
+    }
+
+    if (value === 1) {
+        return "You have one item in your shopping list"
+    }
+
+     if (value > 1) {
+        return "You have more than 1 item in your shopping list"
+    }
+}
+
+```
