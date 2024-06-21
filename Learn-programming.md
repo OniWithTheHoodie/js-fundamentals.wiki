@@ -1590,3 +1590,61 @@ export function getMessage(value) {
 ![image](https://github.com/OniWithTheHoodie/js-fundamentals/assets/144009897/73da139e-e506-49e4-affc-0dd1b6fc086d)
 
 ## Function body
+
+
+## replace.method() 
+
+Van de methods die ik heb geleerd heb ik mijn eerste method kunnen toepassen ik heb de de replace method gebruikt door de JSON tekst in de curly braces voor financial reviews in een variable te plaatsen. Vervolgens heb ik alle JSON data vervangen door input velden.
+
+````js
+
+<%- include('./partials/head') %>
+
+<body>
+        <%- include('./partials/nav') %>
+
+        <main class="main">
+            
+            <nav class="breadcrumb">
+                <ul class="breadcrumb__list">
+                    <li class="breadcrumb__item"><a href="/" class="breadcrumb__link">Home</a></li>
+                    <li class="breadcrumb__item"><a href="/audit" class="breadcrumb__link">Audit</a></li>
+                    <li class="breadcrumb__item"><a href="/financialReview" class="breadcrumb__link">Financial Review</a></li>
+                </ul>
+            </nav>
+        
+            <form class="form" action="/financialReview" method="POST">
+                <h1 class="form__header">Create financial review prompt</h1>
+                <% allPrompts.forEach(prompt => { %>      
+                    <p tabindex="0" class="form__paragraph">
+                        <%- prompt.text.replace("{{ Financial Statement File }}", '<input class="form__input" type="text" name="financial_statement_file" placeholder="Financial Statement File">')
+                                    .replace("{{ Review Date }}", '<input class="form__input" type="date" name="review_date" placeholder="Review Date">')
+                                    .replace("{{ Lead Auditor }}", '<input class="form__input" type="text" name="lead_auditor" placeholder="Lead Auditor">') %>
+                    </p>
+                    
+                    <!-- Hier zitten 2 hidden input velden deze input gebruik ik om de data op te slaan en versturen dit is niet zichtbaar voor de gebruiker in de browser -->
+                    <!-- als de button gesubmit wordt dan wordt de zichtbare data van de zichtbare input + onzichtbare data van hidden input verzonden naar de server -->
+                    <!-- prompt.name komt vanuit de JSON die is gefilterd op id:1 de name: finalcialreview -->
+                    <!-- prompt.text komt vanuit de JSON die is gefilterd op id:1 de text: Json text met de curly brackets -->
+                    <input type="hidden" name="original_text" value="<%- prompt.text %>">
+                    <input type="hidden" value="<%= prompt.name %>">
+                    <div class="form__container--buttons">
+                        <input class="form__button" type="submit" value="Start conversation using this prompt">
+                        <input class="form__cancel" type="reset" value="cancel" />
+                    </div>
+                <% }) %>
+            </form>
+        
+            <!-- Hier word de prompt bericht die in de lege array zit weergeven in een list -->
+            <ul aria-label="This is received prompt" class="prompt">  
+                <h2 class="prompt__send"> Send prompt</h2> 
+                <li aria-label="received prompt message" class="prompt__message"> <%= promptMessages %></li>
+            </ul> 
+        </main> 
+        
+        <%- include('./partials/foot') %>
+    </div>
+</body>
+</html>
+
+``
